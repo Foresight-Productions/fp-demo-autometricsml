@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<!--
+AutoMetrics Moses Lake, Moses Lake WA. Spec demo by Foresight Productions.
+Idea: every visit to this shop ends with a report in three colors, so the page reads itself out the same way: red, yellow, green.
+Motion verb: scan. One bright bar crosses the screen and what it passes turns into something you can read.
+Signature moment: the bar crosses their real shop floor, the picture turns to blue outlines behind it, and behind that stands the finished report. It comes back once and leaves three words the size of the screen.
+Material: their own shop floor and their own building. The outlines are made from the same photo.
+Font: Exo 2, black italic for the big words, normal for reading.
+Color: their blue oklch(0.50 0.19 258), deep blue oklch(0.24 0.10 264), report red oklch(0.53 0.21 27), yellow oklch(0.86 0.17 92), green oklch(0.72 0.18 148), paper oklch(0.975 0.006 250), ink oklch(0.20 0.05 264).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoMetrics Moses Lake | Auto Repair</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="description" content="Auto repair in Moses Lake for all makes and models. Every service includes a free Vehicle Health Report with photos and clear estimates. Call 509-766-2002.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0f1f5c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoMetrics Moses Lake">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-autometricsml/">
+<meta property="og:title" content="AutoMetrics Moses Lake | Auto Repair">
+<meta property="og:description" content="Every service includes a free Vehicle Health Report with photos and clear estimates. Call 509-766-2002.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-autometricsml/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A scan bar crossing the AutoMetrics shop floor">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AutoMetrics Moses Lake | Auto Repair">
+<meta name="twitter:description" content="Every service includes a free Vehicle Health Report with photos and clear estimates. Call 509-766-2002.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-autometricsml/assets/og.jpg">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.className='cine'</script>
+<link rel="preload" as="image" type="image/avif" href="assets/floor.avif" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;0,700;1,900&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"AutoMetrics - Moses Lake","telephone":"+1-509-766-2002","url":"https://moseslakeautorepair.net/","foundingDate":"2017","address":{"@type":"PostalAddress","streetAddress":"216 West Valley Road","addressLocality":"Moses Lake","addressRegion":"WA","postalCode":"98837","addressCountry":"US"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}}</script>
+<style>
+:root{--blue:oklch(.50 .19 258);--deep:oklch(.24 .10 264);--redr:oklch(.53 .21 27);--yel:oklch(.86 .17 92);--grn:oklch(.72 .18 148);--paper:oklch(.975 .006 250);--mist:oklch(.93 .02 252);--ink:oklch(.20 .05 264);--soft:oklch(.42 .05 262);--beam:oklch(.95 .06 210);--gut:clamp(18px,4.6vw,72px);--nav:60px;--f:"Exo 2","Trebuchet MS",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{background:var(--deep);scroll-padding-top:calc(var(--nav) + 10px);-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.5 var(--f);color:var(--ink);background:var(--paper);overflow-x:clip}
+::selection{background:var(--yel);color:var(--ink)}
+img{display:block;max-width:100%}a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.dk :focus-visible{outline-color:var(--yel)}
+h1,h2,.k{font:italic 900 1rem/.86 var(--f);text-transform:uppercase;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(2.5rem,6.2vw,5.6rem)}
+p{text-wrap:pretty;max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 1.3rem;font:700 1.0625rem/1.1 var(--f);text-decoration:none;border:0;border-radius:6px;cursor:pointer;background:var(--blue);color:var(--paper);transition:background-color .18s,transform .18s cubic-bezier(.2,.8,.2,1)}
+.btn:hover{background:var(--deep)}.btn:active{transform:translateY(2px)}
+.btn.y{background:var(--yel);color:var(--ink)}.btn.y:hover{background:var(--paper)}
+.btn.o{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}.btn.o:hover{background:var(--ink);color:var(--paper)}
+.dk .btn.o:hover{background:var(--paper);color:var(--ink)}
+
+#nav{position:fixed;inset:0 0 auto;z-index:60;height:var(--nav);display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);background:var(--deep);color:var(--paper)}
+#nav .logo{font:italic 900 1.5rem/44px var(--f);text-decoration:none;letter-spacing:-.02em}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,36px);list-style:none;padding:0}
+.nav-links a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}.nav-links a:hover{text-decoration:underline}
+.nav-links .tel{font-weight:700;font-size:1.2rem;color:var(--yel)}
+.nav-toggle{display:none}
+
+/* the scan */
+#top{position:relative;background:var(--deep)}
+.scene{position:relative;overflow:clip}
+.ly{position:relative;height:100svh;min-height:600px;padding-top:var(--nav);overflow:clip}
+.a,.b{background:var(--blue);color:var(--paper);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,904px);grid-template-rows:auto 1fr;align-items:end}
+.b{background:var(--deep);color:oklch(.80 .10 235)}
+.a .k,.b .k{font-size:min(22svh,14vw);grid-column:1/-1;align-self:start;padding:3.6svh var(--gut) 2svh;white-space:nowrap}.a .k span,.b .k span{display:block}
+.lead{padding:0 32px 5svh var(--gut);align-self:end;max-width:520px}
+.lead p{font-size:1.25rem;line-height:1.4}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.pic{align-self:end;justify-self:end;width:100%}
+.pic img{width:100%;height:min(61svh,456px);object-fit:cover;object-position:78% 40%}
+.b{display:none}
+.rep{background:var(--ink);display:grid;grid-template-rows:auto repeat(6,1fr);gap:4px;height:auto;min-height:0}
+.rep>p{max-width:none;padding:10px var(--gut);color:var(--paper);font-weight:600}
+.rw{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gut);min-height:84px}
+.rw .k{font-size:min(11.4svh,13vw);line-height:1}
+.rw b{font:700 clamp(1.05rem,2.3vw,1.9rem)/1 var(--f);display:flex;align-items:center;gap:.5em;white-space:nowrap}
+.rw svg{width:1.3em;height:1.3em;flex:none}
+.R{background:var(--redr);color:var(--paper)}.Y{background:var(--yel);color:var(--ink)}.G{background:var(--grn);color:var(--ink)}
+.sum{background:var(--grn);display:grid;grid-template-rows:repeat(3,minmax(0,1fr));height:auto;min-height:0}
+.sum div{display:flex;align-items:center;justify-content:space-between;gap:12px 48px;padding:24px var(--gut)}
+.sum .k{font-size:min(21svh,9.4vw);line-height:.84;white-space:nowrap}
+.sum p:last-child{font-size:1.25rem;line-height:1.35;font-weight:600;max-width:30ch}
+.bar1,.bar2{display:none}
+.cine #top{height:350svh}
+.cine .scene{position:sticky;top:0;height:100svh;min-height:600px}
+.cine .ly{position:absolute;inset:0;height:auto;min-height:0}
+.cine .b{display:grid;clip-path:inset(0 100% 0 0)}
+.cine .rep{clip-path:inset(0 100% 0 0)}
+.cine .sum{clip-path:inset(0 0 0 100%)}
+.cine .bar1,.cine .bar2{display:block;position:absolute;top:var(--nav);bottom:0;left:0;width:100%;z-index:9;transform:translateX(-1%);pointer-events:none}
+.bar1::before,.bar2::before{content:"";position:absolute;inset:0 auto 0 -5px;width:10px;background:var(--beam);box-shadow:0 0 34px 8px oklch(.85 .14 215/.75)}
+.cine .bar2{transform:translateX(112%)}
+
+/* sort it */
+#sort{padding:clamp(48px,7vw,104px) var(--gut)}
+#sort>p{font-size:1.2rem;margin:18px 0 28px}
+.cols{display:grid;grid-template-columns:1.1fr 1.1fr .9fr;gap:clamp(18px,2.4vw,36px);align-items:start}
+.cols h3{font:700 1.35rem/1.2 var(--f);padding:14px 16px;border-radius:6px}
+.cols ul{list-style:none;padding:0;margin:8px 0 0}
+.cols label{display:flex;gap:12px;align-items:center;min-height:48px;padding:6px 4px;border-bottom:1px solid oklch(.84 .03 255);cursor:pointer;font-weight:600;line-height:1.3}
+.cols input{appearance:none;flex:none;width:44px;height:44px;margin:0 -10px 0 -9px;cursor:pointer;display:grid;place-items:center;border-radius:6px}
+.cols input::before,.cols input::after{content:"";grid-area:1/1}
+.cols input::before{width:26px;height:26px;border:2px solid var(--soft);border-radius:5px}
+.cols input::after{width:14px;height:8px;border:solid var(--ink);border-width:0 0 3px 3px;transform:translateY(-2px) rotate(-45deg) scale(0);transition:transform .16s cubic-bezier(.2,.8,.2,1)}
+.cols input:checked::after{transform:translateY(-2px) rotate(-45deg) scale(1)}.cols input:checked::before{border-color:var(--ink)}
+.cr input:checked::before{background:var(--redr)}.cr input:checked::after{border-color:var(--paper)}.cy input:checked::before{background:var(--yel)}.cg input:checked::before{background:var(--grn)}
+.cols label:hover{background:var(--mist)}
+.res{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;padding:20px 22px;border-radius:8px;background:var(--mist);transition:background-color .25s,color .25s}
+.res p{font-weight:700;font-size:1.2rem;line-height:1.35}
+.res div{display:flex;flex-wrap:wrap;gap:10px}
+.res[data-c=R]{background:var(--redr);color:var(--paper)}.res[data-c=Y]{background:var(--yel)}.res[data-c=G]{background:var(--grn)}
+.res[data-c] .btn{background:var(--ink);color:var(--paper)}
+
+/* the visit */
+#visit{background:var(--deep);color:var(--paper);padding:clamp(48px,7vw,104px) var(--gut);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,80px)}
+#visit ol{list-style:none;padding:0}
+#visit li{padding:18px 0;border-top:1px solid oklch(.46 .10 262)}#visit li:last-child{border-bottom:1px solid oklch(.46 .10 262)}
+#visit h3{font:700 1.4rem/1.2 var(--f);margin-bottom:4px}
+#visit .side p{margin-top:20px;font-size:1.15rem}
+
+/* waiting and word of mouth */
+#folks{background:var(--yel);padding:clamp(48px,7vw,100px) var(--gut)}
+#folks .q{display:grid;grid-template-columns:7fr 5fr;gap:28px clamp(28px,5vw,80px);margin-top:clamp(24px,3vw,44px)}
+#folks blockquote p{font:600 1.35rem/1.35 var(--f)}#folks .q>blockquote p{font:700 clamp(1.7rem,3.3vw,3rem)/1.12 var(--f);letter-spacing:-.015em}
+#folks footer{margin-top:8px}#folks .src{margin-top:14px}
+#folks .two{display:grid;gap:24px;align-content:start}
+
+/* what we fix */
+#fix{padding:clamp(48px,7vw,100px) var(--gut);display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:28px clamp(28px,5vw,80px)}
+#fix .big{max-width:none;font:700 clamp(1.2rem,1.9vw,1.7rem)/1.35 var(--f);letter-spacing:-.01em;margin-top:18px}
+#fix dl{display:grid;gap:16px}#fix dt{font-weight:700;font-size:1.2rem}#fix dd{margin:0}
+
+/* contact */
+#call{background:var(--blue);color:var(--paper)}
+#call .shop{display:block;padding:clamp(40px,6vw,88px) var(--gut) 0}#call .shop img{width:100%;height:auto;max-width:1285px;border-bottom:0}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);height:18px;margin:0 var(--gut);max-width:1285px}
+#ask{padding:clamp(40px,6vw,88px) var(--gut);display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,80px)}
+#ask .num{display:inline-block;font:italic 900 clamp(3rem,7.4vw,6.8rem)/1 var(--f);letter-spacing:-.04em;text-decoration:none;color:var(--yel);margin:14px 0 10px;white-space:nowrap}
+#ask address{font-style:normal;display:grid;gap:4px}#ask address a{display:inline-flex;align-items:center;min-height:44px}
+form{display:grid;gap:14px;align-content:start}form label{font-weight:700;display:grid;gap:6px}
+form input,form textarea{font:400 1.0625rem/1.4 var(--f);color:var(--ink);background:var(--paper);border:2px solid var(--paper);border-radius:6px;padding:12px 14px;min-height:50px;width:100%;caret-color:var(--blue)}
+form textarea{min-height:120px;resize:vertical}form output{font-weight:700}
+.end{background:var(--deep);color:var(--paper);padding:18px var(--gut) 24px;display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}.end a{display:inline-flex;align-items:center;min-height:44px}
+#bar{display:none}
+
+@media(max-width:1000px){.cols{grid-template-columns:1fr 1fr}.cg{grid-column:1/-1}}
+@media(max-width:768px){
+ .nav-toggle{display:block;position:relative;z-index:2;width:48px;height:48px;margin-right:-10px;background:none;border:0;color:inherit;cursor:pointer}
+ .nav-toggle i{position:absolute;left:11px;width:26px;height:3px;background:currentColor;transition:transform .25s cubic-bezier(.2,.8,.2,1)}.nav-toggle i:first-child{top:18px}.nav-toggle i:last-child{top:27px}
+ .nav-toggle[aria-expanded=true] i:first-child{transform:translateY(4.5px) rotate(45deg)}.nav-toggle[aria-expanded=true] i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+ .nav-links{position:fixed;inset:0;z-index:1;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;padding:80px var(--gut) 40px;background:var(--deep);visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}.nav-links.open{visibility:visible;opacity:1}
+ .nav-links a{font:italic 900 2.5rem/1.1 var(--f);letter-spacing:-.02em}.nav-links .tel{font-size:2.5rem}
+ #nav .logo{position:relative;z-index:2}
+ .cols,#visit,#fix,#ask,#folks .q{grid-template-columns:minmax(0,1fr)}.cg{grid-column:auto}
+ .cols label{min-height:46px}
+ .res .btn{flex:1;padding:0 .9rem;white-space:nowrap}.res div{width:100%}
+ #call .shop{padding:0}.tri{margin:0}#call .shop img{height:62vw;object-fit:cover;object-position:0 50%}
+ #bar{display:grid;grid-template-columns:1.2fr 1fr;position:fixed;inset:auto 0 0;z-index:50;transform:translateY(110%);transition:transform .28s cubic-bezier(.2,.8,.2,1);visibility:hidden}#bar.up{transform:none;visibility:visible}
+ #bar a{display:flex;align-items:center;justify-content:center;min-height:58px;padding-bottom:env(safe-area-inset-bottom);font-weight:700;text-decoration:none;background:var(--ink);color:var(--paper)}#bar a+a{background:var(--blue)}
+}
+@media(orientation:portrait){
+ .a,.b{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;align-items:stretch}
+ .a .k,.b .k{font-size:min(19.4vw,15svh);padding:2.6svh var(--gut) 2.2svh}
+ .pic{grid-row:2;position:relative;align-self:stretch;min-height:0}.pic picture{position:absolute;inset:0}.pic img{height:100%;object-position:84% 40%}
+ .lead{grid-row:3;padding:16px var(--gut) 20px;max-width:none}.lead p{font-size:1.125rem}.acts{margin-top:14px;flex-wrap:nowrap}.acts .btn{padding:0 .95rem;font-size:1rem;white-space:nowrap}
+ .rw .k{font-size:min(9.6svh,15.5vw)}
+ .sum .k{font-size:min(12svh,14.6vw)}.sum div{flex-direction:column;align-items:flex-start;justify-content:center;gap:12px}.sum p:last-child{font-size:1.125rem}
+}
+@media(max-width:768px){.cine .rep,.cine .sum{padding-bottom:58px}}
+@media(orientation:portrait){
+ .cine .b,.cine .rep{clip-path:inset(0 0 100% 0)}.cine .sum{clip-path:inset(100% 0 0 0)}
+ .cine .bar1,.cine .bar2{transform:none}.bar1::before,.bar2::before{inset:-5px 0 auto;width:auto;height:10px}.cine .bar2{transform:translateY(112%)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ok" viewBox="0 0 24 24"><path d="M4 12.5l5.5 5.5L20 6.500" fill="none" stroke="currentColor" stroke-width="3.500"/></symbol><symbol id="wa" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.500" fill="none" stroke="currentColor" stroke-width="3"/><path d="M12 6.500V12l3.500 2.500" fill="none" stroke="currentColor" stroke-width="3"/></symbol><symbol id="no" viewBox="0 0 24 24"><path d="M12 3v11M12 18v3" fill="none" stroke="currentColor" stroke-width="4"/></symbol></svg>
+<nav id="nav" class="dk" aria-label="Main"><a class="logo" href="#top">AutoMetrics</a>
+<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+<ul class="nav-links" id="links"><li><a href="#sort">Check my car</a></li><li><a href="#visit">Your visit</a></li><li><a href="#fix">What we fix</a></li><li><a href="#ask">Get a quote</a></li><li><a class="tel" href="tel:+15097662002">509-766-2002</a></li></ul></nav>
+<main>
+<section id="top" class="dk" aria-label="What the inspection shows">
+<div class="scene">
+<div class="ly a"><h1 class="k"><span>See what</span> <span>we see.</span></h1>
+<div class="lead"><p>AutoMetrics is auto repair in Moses Lake. Every service comes with a free Vehicle Health Report: photos, notes and clear estimates.</p><div class="acts"><a class="btn y" href="tel:+15097662002">Call 509-766-2002</a><a class="btn o" href="#sort">Check my car</a></div></div>
+<div class="pic"><picture><source type="image/avif" srcset="assets/floor.avif"><img src="assets/floor.webp" width="904" height="456" fetchpriority="high" alt="The AutoMetrics shop floor, with red lifts, a silver car in the air and a dark sedan with its hood up"></picture></div></div>
+<div class="ly b" aria-hidden="true"><p class="k"><span>See what</span> <span>we see.</span></p><div class="lead"></div><div class="pic"><picture><source type="image/avif" srcset="assets/scan.avif"><img src="assets/scan.webp" width="904" height="456" alt=""></picture></div></div>
+<div class="ly rep"><p>A sample report. Yours has photos.</p>
+<div class="rw R"><span class="k">Brakes</span><b>Now<svg aria-hidden="true"><use href="#no"/></svg></b></div>
+<div class="rw Y"><span class="k">Tires</span><b>Soon<svg aria-hidden="true"><use href="#wa"/></svg></b></div>
+<div class="rw G"><span class="k">Oil</span><b>Good<svg aria-hidden="true"><use href="#ok"/></svg></b></div>
+<div class="rw G"><span class="k">Battery</span><b>Good<svg aria-hidden="true"><use href="#ok"/></svg></b></div>
+<div class="rw G"><span class="k">Belts</span><b>Good<svg aria-hidden="true"><use href="#ok"/></svg></b></div>
+<div class="rw G"><span class="k">Lights</span><b>Good<svg aria-hidden="true"><use href="#ok"/></svg></b></div></div>
+<div class="ly sum"><div class="R"><p class="k">Fix it now.</p><p>You see the photo and the estimate first.</p></div><div class="Y"><p class="k">Plan for it.</p><p>It will need work. You have time to budget.</p></div><div class="G"><p class="k">Leave it be.</p><p>It passed. There is nothing to buy.</p></div></div>
+<div class="bar1" aria-hidden="true"></div><div class="bar2" aria-hidden="true"></div>
+</div>
+</section>
+
+<section id="sort">
+<h2>What color is your car today?</h2>
+<p id="open">We are open Monday to Friday, 7 AM to 6 PM, at 216 West Valley Road.</p>
+<div class="cols">
+<div class="cr"><h3 class="R">Stop driving and call</h3><ul><li><label><input type="checkbox" value="brake pedal sinks or it is hard to stop">Brake pedal sinks, or it is hard to stop</label></li><li><label><input type="checkbox" value="engine is overheating">The engine is overheating</label></li><li><label><input type="checkbox" value="oil pressure light is on">The oil pressure light is on</label></li><li><label><input type="checkbox" value="tire has a bulge or is losing air fast">A tire has a bulge or is losing air fast</label></li></ul></div>
+<div class="cy"><h3 class="Y">Get it looked at soon</h3><ul><li><label><input type="checkbox" value="check engine light is on">The check engine light is on</label></li><li><label><input type="checkbox" value="brakes squeal or shake">The brakes squeal or shake</label></li><li><label><input type="checkbox" value="something is leaking">There is a spot under the car</label></li><li><label><input type="checkbox" value="runs rough or feels slow">It runs rough or feels slow</label></li><li><label><input type="checkbox" value="A/C blows warm">The A/C blows warm</label></li></ul></div>
+<div class="cg"><h3 class="G">Nothing wrong, keep it that way</h3><ul><li><label><input type="checkbox" value="oil change">Oil change</label></li><li><label><input type="checkbox" value="scheduled maintenance">Scheduled maintenance</label></li><li><label><input type="checkbox" value="buying a car and want it checked first">Check a car before I buy it</label></li></ul></div>
+</div>
+<div class="res" id="res"><p id="msg1" aria-live="polite">Tick what fits. We will tell you what to do next.</p><div><a class="btn" href="tel:+15097662002">Call the shop</a><a class="btn" id="send" href="#ask">Send this list</a></div></div>
+</section>
+
+<section id="visit" class="dk">
+<div class="side"><h2>Nothing starts until you say so.</h2><p>“No additional work begins until you have reviewed all recommendations and given your approval.” We put that in writing.</p><p>Need a ride? The shuttle is complimentary, and so are the car wash and the air freshener when yours is done.</p></div>
+<ol><li><h3>Book it</h3><p>Call, text us, or schedule online through Google.</p></li><li><h3>Drop it off</h3><p>Approve the work order by email ahead of time, and everything is ready when you arrive.</p></li><li><h3>Read your report</h3><p>You get a secure link with estimates, photos and notes. Look at it any time.</p></li><li><h3>Pick what gets done</h3><p>We order the parts, give you an estimated finish time, and test-drive it afterward.</p></li><li><h3>Come and get it</h3><p>We text you the invoice, and walk you through the work when you pick it up.</p></li></ol>
+</section>
+
+<section id="folks">
+<h2>507 reviews, and one that sums it up.</h2><p class="src">Review count from our website, moseslakeautorepair.net, December 2026.</p>
+<div class="q"><blockquote><p>“They don't tell you you need this or that. They inform you of problems and let you take care of them when needed.”</p><footer>Jeff Dilley, September 2026</footer></blockquote>
+<div class="two"><blockquote><p>“We were 700 miles from home and they treated us like neighbors.”</p><footer>Dave Oakes, October 2026</footer></blockquote><blockquote><p>“Massage chairs def turned me into a repeat customer.”</p><footer>Z, September 2026</footer></blockquote></div></div>
+</section>
+
+<section id="fix">
+<div><h2>All makes. Really.</h2><p class="big">Acura, Alfa Romeo, Audi, Bentley, BMW, Buick, Cadillac, Chevrolet, Chrysler, Dodge, Fiat, Ford, GMC, Honda, Hyundai, Infiniti, Jaguar, Jeep, Kia, Lamborghini, Land Rover, Lexus, Lincoln, Maserati, Mazda, Mercedes-Benz, Mercury, Mitsubishi, Nissan, Pontiac, Porsche, Saab, Saturn, Scion, Smart, Sprinter, Subaru, Tesla, Toyota, Volkswagen, Volvo.</p></div>
+<dl><div><dt>What we do</dt><dd>Brakes, engine repair, diagnostics, oil changes, tires, air conditioning and maintenance, by ASE certified technicians.</dd></div><div><dt>How we stand behind it</dt><dd>A 2-year/24,000-mile warranty on qualifying repairs.</dd></div><div><dt>How long we have been at it</dt><dd>In Moses Lake since the fall of 2017. Our Yakima shop opened back in 1996.</dd></div></dl>
+</section>
+
+<section id="call" class="dk">
+<picture class="shop"><source type="image/avif" srcset="assets/shop.avif"><img src="assets/shop.webp" width="1285" height="492" loading="lazy" decoding="async" alt="The AutoMetrics building in Moses Lake, white and blue with a big blue sign"></picture>
+<div class="tri" aria-hidden="true"><i class="R"></i><i class="Y"></i><i class="G"></i></div>
+<div id="ask"><div><h2>Come get your report.</h2><a class="num" href="tel:+15097662002">509-766-2002</a><address><a href="https://www.google.com/maps/search/?api=1&amp;query=AutoMetrics+216+West+Valley+Road+Moses+Lake+WA+98837">216 West Valley Road, Moses Lake, WA 98837</a><span>Monday to Friday, 7 AM to 6 PM. Closed Saturday and Sunday.</span></address></div>
+<form novalidate><label>Name<input name="name" autocomplete="name"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Year, make, model, and what it is doing<textarea name="msg" id="msg"></textarea></label><button class="btn y" type="submit">Ask for a quote</button><output id="out"></output></form></div>
+<div class="end"><span>AutoMetrics Moses Lake</span><a href="#top">Scan it again</a></div>
+</section>
+</main>
+<div id="bar" class="dk"><a href="tel:+15097662002">Call 509-766-2002</a><a href="#ask">Get a quote</a></div>
+<script defer src="assets/lib/gsap.min.js"></script><script defer src="assets/lib/ScrollTrigger.min.js"></script>
+<script>
+(()=>{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const t=$('.nav-toggle'),l=$('.nav-links'),set=o=>{l.classList.toggle('open',o);t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.style.overflow=o?'hidden':''};
+t.onclick=()=>set(!l.classList.contains('open'));l.onclick=e=>{if(e.target.closest('a'))set(false)};addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){set(false);t.focus()}});
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value])),h=+p.hour,wk=!/Sat|Sun/.test(p.weekday),on=wk&&h>=7&&h<18;
+$('#open').textContent=(on?'We are open right now, until 6 PM.':wk&&h<7?'We open at 7 this morning.':'We are closed right now.')+' Monday to Friday, 7 AM to 6 PM, at 216 West Valley Road.';
+const m=$('#msg');let auto='';const fill=v=>{if(m.value===auto)m.value=auto=v;else if(!m.value.includes(v.trim()))m.value+='\n'+v};
+const B=$$('.cols input'),res=$('#res'),say={R:'Please do not drive it. Park somewhere safe and call us.',Y:'It can get worse. Bring it in soon, and ask us if you can drive it here.',G:'Good. Book it when it suits you. The free report comes with it.'};
+const up=()=>{const c=['R','Y','G'].find(k=>$('.c'+k.toLowerCase()+' input:checked'));c?res.dataset.c=c:delete res.dataset.c;$('#msg1').textContent=c?say[c]:'Tick what fits. We will tell you what to do next.'};B.forEach(i=>i.addEventListener('change',up));up();
+$('#send').addEventListener('click',()=>{const g=B.filter(i=>i.checked).map(i=>i.value);if(g.length)fill('My car: '+g.join(', ')+'.')});
+$('form').addEventListener('submit',e=>{e.preventDefault();$('#out').textContent='This is a preview, so the form is not connected yet. Call 509-766-2002.'});
+const bar=$('#bar'),ask=$('#ask');let q=0;const f=()=>{q=0;bar.classList.toggle('up',scrollY>innerHeight*.12&&ask.getBoundingClientRect().top>innerHeight*.85)};addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(f)},{passive:true});f()})();
+addEventListener('DOMContentLoaded',()=>{const R=document.documentElement;if(!R.classList.contains('cine'))return;if(!window.gsap||!window.ScrollTrigger){R.classList.remove('cine');return}
+ document.querySelector('.a').addEventListener('focusin',()=>{if(scrollY>innerHeight*.15)scrollTo({top:0,behavior:'instant'})});
+ gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
+ gsap.matchMedia().add({p:'(orientation:portrait)',l:'(orientation:landscape)'},c=>{const p=c.conditions.p,k=p?'yPercent':'xPercent',shut=p?'inset(0% 0% 100% 0%)':'inset(0% 100% 0% 0%)',open='inset(0% 0% 0% 0%)',back=p?'inset(100% 0% 0% 0%)':'inset(0% 0% 0% 100%)',L=p?.22:.32;
+ gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'#top',start:'top top',end:'bottom bottom',scrub:.35,invalidateOnRefresh:true}})
+  .fromTo('.bar1',{x:0,y:0,[k]:0},{[k]:112,duration:.952},.06).fromTo('.b',{clipPath:shut},{clipPath:open,duration:.85},.06)
+  .fromTo('.rep',{clipPath:shut},{clipPath:open,duration:.85},.06+L)
+  .fromTo('.bar2',{x:0,y:0,[k]:112},{[k]:-12,duration:.93},1.42).fromTo('.sum',{clipPath:back},{clipPath:open,duration:.75},1.51).to({},{duration:.25})});
+ document.fonts.ready.then(()=>ScrollTrigger.refresh())});
+</script>
+</body>
+</html>
